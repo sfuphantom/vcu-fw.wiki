@@ -32,5 +32,5 @@ With "BuildConfig_Launchpad-1224" set as your Active Build Configuration, CCS ID
 
 Same thing happens when you select "BuildConfig_VCU-REV2" as your Active Build Configuration, CCS IDE will exclude. Launchpad specific files that are in the project from build process. 
 
-
+Now you can begin adding code to the project and build for your target, either VCU or the Launchpad 1224. 
  
